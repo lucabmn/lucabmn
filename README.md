@@ -25,22 +25,6 @@ Part of **[Nilovon](https://github.com/Nilovon)** — a small team shipping prod
 
 ---
 
-### Stack
-
-**Core**
-`TypeScript` `Next.js` `React` `Node.js` `Tailwind CSS` `shadcn/ui`
-
-**Data & API**
-`PostgreSQL` `MySQL` `SQLite` `Drizzle` `Prisma` `tRPC` `oRPC`
-
-**Platform**
-`Docker` `Kubernetes` `GitHub Actions` `Nginx` `Azure`
-
-**Cross-platform**
-`Tauri` `Electron` `React Native`
-
----
-
 ### Focus right now
 
 - Shipping **wavex** toward a public release
